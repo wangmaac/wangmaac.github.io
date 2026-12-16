@@ -28,3 +28,5 @@ if RUBY_PLATFORM =~ /linux-musl/
 end
 
 gem "webrick", "~> 1.8"
+# Ruby 3.4 부터 기본으로 들어 있지 않다. liquid 4 가 쓴다.
+gem "bigdecimal"
