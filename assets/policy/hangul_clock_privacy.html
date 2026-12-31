@@ -17,16 +17,16 @@
 </head>
 <body>
     <h1>개인정보처리방침</h1>
-    <p>이 방침은 안드로이드 앱 <strong>빛글</strong>(패키지명 <code>com.ghsong.hangul_clock</code>)에 적용됩니다.
+    <p>이 방침은 <strong>빛글</strong>의 안드로이드 앱(<code>com.ghsong.hangul_clock</code>)과 iPhone·iPad 앱(<code>com.ghsong.hangulclock</code>)에 적용됩니다.
        앱은 회원가입이나 로그인을 요구하지 않고, 이름·이메일·전화번호를 수집하지 않으며, 광고를 싣지 않습니다.</p>
 
     <h2>1. 처리하는 정보</h2>
     <table>
         <tr><th>항목</th><th>목적</th><th>어디에 두는지</th></tr>
         <tr>
-            <td>앱 전용 기기 번호(ANDROID_ID)를 SHA-256으로 바꾼 값과 체험 시작 시각</td>
+            <td>(안드로이드만) 앱 전용 기기 번호(ANDROID_ID)를 SHA-256으로 바꾼 값과 체험 시작 시각</td>
             <td>7일 무료 체험을 한 번만 쓰도록 세기 위해. 첫 화면에서 "7일 무료로 시작"을 누를 때부터 보냅니다.</td>
-            <td>서버. 원래 번호는 기기 밖으로 나가지 않습니다.</td>
+            <td>서버. 원래 번호는 기기 밖으로 나가지 않습니다. iPhone·iPad에서는 App Store에 남는 체험 기록을 읽을 뿐 서버로 보내지 않습니다.</td>
         </tr>
         <tr>
             <td>고른 도시 번호</td>
@@ -41,12 +41,12 @@
         <tr>
             <td>구매 여부</td>
             <td>앱을 쓸 수 있는지 확인하기 위해</td>
-            <td>기기와 Google Play. 결제 정보는 앱이 받지 않습니다.</td>
+            <td>기기와 Google Play 또는 App Store. 결제 정보는 앱이 받지 않습니다.</td>
         </tr>
         <tr>
             <td>화면 옵션, 마지막 날씨</td>
             <td>앱을 다시 켰을 때 이어서 보여 주기 위해</td>
-            <td>기기(안드로이드 백업을 켰다면 Google 계정 백업에 포함될 수 있습니다)</td>
+            <td>기기(백업을 켰다면 Google 계정이나 iCloud 백업에 포함될 수 있습니다)</td>
         </tr>
         <tr>
             <td>앱 사용 통계: 연 화면, 체험·결제 화면·구매 단계, 고른 화면 옵션(표시 모드·서체·색상·배경 등), 기기 모델·OS·앱 버전, 국가 수준의 지역, Firebase 앱 인스턴스 ID</td>
@@ -69,18 +69,18 @@
     <ul>
         <li>서버는 Cloudflare(Workers·D1)에 있으며, 서버 위치는 대한민국 밖일 수 있습니다.</li>
         <li>날씨는 기상청, 한국환경공단 에어코리아, MET Norway에서 받습니다. 이곳에는 도시의 좌표나 측정소 이름만 보내고 사용자에 관한 정보는 보내지 않습니다.</li>
-        <li>결제는 Google Play가 처리합니다.</li>
+        <li>결제는 안드로이드에서는 Google Play가, iPhone·iPad에서는 Apple이 처리합니다.</li>
         <li>사용 통계와 오류 보고는 Google(Firebase)이 처리하며, 대한민국 밖 서버에 저장될 수 있습니다. 이름·이메일·체험용 기기 번호는 함께 보내지 않습니다.</li>
     </ul>
 
     <h2>3. 보관과 삭제</h2>
-    <p>체험 기록(바꾼 기기 번호와 시작 시각)은 체험을 다시 쓰는 것을 막기 위해 서비스를 마칠 때까지 보관합니다.
+    <p>서버의 체험 기록(안드로이드의 바꾼 기기 번호와 시작 시각)은 체험을 다시 쓰는 것을 막기 위해 서비스를 마칠 때까지 보관합니다.
        삭제를 원하면 아래 주소로 알려 주세요. 기기에 있는 값은 앱을 지우면 함께 지워집니다.</p>
 
     <h2>4. 권한</h2>
     <ul>
         <li>대략 위치: "현재 위치로 찾기"를 누를 때만 묻습니다. 거부해도 도시 이름으로 찾을 수 있습니다.</li>
-        <li>알람 및 리마인더: 홈 위젯의 시각을 1분마다 맞추는 데만 씁니다.</li>
+        <li>알람 및 리마인더(안드로이드만): 홈 위젯의 시각을 1분마다 맞추는 데만 씁니다.</li>
     </ul>
 
     <h2>5. 어린이</h2>
@@ -97,48 +97,48 @@
 
     <h2>7. 문의</h2>
     <p>운영자: 송건호 · <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a></p>
-    <p>시행일: 2026년 11월 24일 · 변경: 2026년 12월 16일(사용 통계·오류 보고 추가)</p>
+    <p>시행일: 2026년 11월 24일 · 변경: 2026년 12월 16일(사용 통계·오류 보고 추가), 2026년 12월 30일(iPhone·iPad 앱 추가)</p>
 
     <div class="en">
         <h1>Privacy Policy</h1>
-        <p>This policy covers the Android app <strong>Bitgeul</strong> (<code>com.ghsong.hangul_clock</code>).
+        <p>This policy covers <strong>Bitgeul</strong> for Android (<code>com.ghsong.hangul_clock</code>) and for iPhone and iPad (<code>com.ghsong.hangulclock</code>).
            There is no sign-up and no advertising, and we do not collect your name, email or phone number.</p>
         <ul>
-            <li><strong>Trial record</strong>: a SHA-256 hash of the app-specific device number (ANDROID_ID) and the trial start time are stored on our server so the 7-day trial is used once. They are sent only after you tap "Start 7 days free". The original number never leaves the device. Kept until the service ends; email us to ask for deletion.</li>
+            <li><strong>Trial record (Android only)</strong>: a SHA-256 hash of the app-specific device number (ANDROID_ID) and the trial start time are stored on our server so the 7-day trial is used once. They are sent only after you tap "Start 7 days free". The original number never leaves the device. Kept until the service ends; email us to ask for deletion. On iPhone and iPad the app only reads the trial record kept by the App Store and sends nothing to our server.</li>
             <li><strong>City</strong>: the number of the city you choose is sent to fetch weather. It is not stored and is never sent together with the device value.</li>
             <li><strong>Approximate location</strong>: the coordinates are used only on the device, only when you tap "Use current location", and are never stored or sent. Only the number of the city found this way is sent, as described above.</li>
-            <li><strong>Purchase status</strong>: checked with Google Play. We never receive payment details.</li>
+            <li><strong>Purchase status</strong>: checked with Google Play or the App Store. We never receive payment details.</li>
             <li><strong>Usage statistics</strong>: screens opened, trial/paywall/purchase steps, chosen display options (mode, font, colors, background, etc.), device model, OS and app version, country-level region and the Firebase app instance ID are sent to Google (Firebase Analytics) to improve the app. No advertising ID is collected and the data is not used for ads or ad personalization. Deleted according to the Google Analytics retention setting.</li>
             <li><strong>Crash reports</strong>: where the app crashed or hit an error, device model, OS and app version and the Crashlytics installation ID are sent to Google (Firebase Crashlytics) to fix bugs. Deleted after 90 days.</li>
             <li><strong>IP address</strong>: used while handling a request to prevent abuse. Not stored.</li>
-            <li><strong>Settings and last weather</strong>: kept on the device, and in your Google backup if enabled.</li>
+            <li><strong>Settings and last weather</strong>: kept on the device, and in your Google or iCloud backup if enabled.</li>
         </ul>
-        <p>The server runs on Cloudflare (Workers, D1) and may be outside your country. Weather comes from KMA, AirKorea and MET Norway, which receive only city coordinates or station names. Payments are handled by Google Play. Usage statistics and crash reports are processed by Google (Firebase) and may be stored outside your country; your name, email and trial device value are never sent with them.</p>
-        <p>The "Alarms &amp; reminders" permission is used only to keep the home screen widget on time. The app is not directed at children under 13.</p>
+        <p>The server runs on Cloudflare (Workers, D1) and may be outside your country. Weather comes from KMA, AirKorea and MET Norway, which receive only city coordinates or station names. Payments are handled by Google Play on Android and by Apple on iPhone and iPad. Usage statistics and crash reports are processed by Google (Firebase) and may be stored outside your country; your name, email and trial device value are never sent with them.</p>
+        <p>The "Alarms &amp; reminders" permission (Android only) is used only to keep the home screen widget on time. The app is not directed at children under 13.</p>
         <h2>EEA, UK and Switzerland</h2>
         <p>Legal bases: performance of a contract (weather, purchase checks; GDPR Art. 6(1)(b)) and legitimate interests (counting the trial once, preventing abuse, improving the app with usage statistics and crash reports; Art. 6(1)(f)); email us to object to usage statistics. Transfers outside Europe rely on safeguards such as the EU Standard Contractual Clauses. You may request access, rectification, erasure, restriction, objection or portability; we answer within one month, and you may complain to your supervisory authority. There are no accounts and we hold only a hashed device value, so we may need additional details to find your record. Apart from calculating whether the trial has ended, no automated decisions with legal effect are made.</p>
-        <p>Operator: Gunho Song · <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a> · Effective November 24, 2026 · Updated December 16, 2026 (usage statistics and crash reports)</p>
+        <p>Operator: Gunho Song · <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a> · Effective November 24, 2026 · Updated December 16, 2026 (usage statistics and crash reports) and December 30, 2026 (iPhone and iPad app)</p>
     </div>
 
     <div class="en">
         <h1>プライバシーポリシー</h1>
-        <p>本ポリシーはAndroidアプリ<strong>ビッグル</strong>(<code>com.ghsong.hangul_clock</code>)に適用されます。
+        <p>本ポリシーは<strong>ビッグル</strong>のAndroidアプリ(<code>com.ghsong.hangul_clock</code>)とiPhone・iPadアプリ(<code>com.ghsong.hangulclock</code>)に適用されます。
            会員登録や広告はなく、氏名・メール・電話番号は収集しません。</p>
         <ul>
-            <li><strong>体験の記録</strong>: アプリ専用の端末番号(ANDROID_ID)をSHA-256で変換した値と体験の開始時刻を、7日間の無料体験を一度だけ数えるためにサーバーに保存します。「7日間無料で始める」を押してから送信します。元の番号は端末の外に出ません。サービス終了まで保管し、削除はメールで承ります。</li>
+            <li><strong>体験の記録(Androidのみ)</strong>: アプリ専用の端末番号(ANDROID_ID)をSHA-256で変換した値と体験の開始時刻を、7日間の無料体験を一度だけ数えるためにサーバーに保存します。「7日間無料で始める」を押してから送信します。元の番号は端末の外に出ません。サービス終了まで保管し、削除はメールで承ります。iPhone・iPadではApp Storeに残る体験の記録を読むだけで、サーバーには送信しません。</li>
             <li><strong>都市</strong>: 選んだ都市の番号を天気の取得のために送信します。保存せず、端末の値と一緒に送ることもありません。</li>
             <li><strong>おおよその位置情報</strong>: 「現在地から探す」を押したときに座標を端末内だけで使い、保存も送信もしません。こうして選ばれた都市の番号だけを、上記のとおり天気を取得するときに送ります。</li>
-            <li><strong>購入の有無</strong>: Google Playで確認します。支払い情報は受け取りません。</li>
+            <li><strong>購入の有無</strong>: Google PlayまたはApp Storeで確認します。支払い情報は受け取りません。</li>
             <li><strong>利用統計</strong>: 開いた画面、体験・購入画面・購入の段階、選んだ表示オプション(表示モード・フォント・色・背景など)、端末モデル・OS・アプリのバージョン、国レベルの地域、FirebaseアプリインスタンスIDを、アプリ改善のためGoogle(Firebase Analytics)に送信します。広告IDは収集せず、広告や広告のパーソナライズには使いません。Google Analyticsの保持期間の設定に従って削除されます。</li>
             <li><strong>エラー報告</strong>: アプリが停止・エラーになったコードの位置、端末モデル・OS・アプリのバージョン、CrashlyticsインストールIDを、不具合修正のためGoogle(Firebase Crashlytics)に送信します。90日後に削除されます。</li>
             <li><strong>IPアドレス</strong>: 過度なアクセスを防ぐため処理中にのみ使い、保存しません。</li>
-            <li><strong>設定と最後の天気</strong>: 端末に保存します(Androidのバックアップを有効にしている場合は含まれることがあります)。</li>
+            <li><strong>設定と最後の天気</strong>: 端末に保存します(GoogleやiCloudのバックアップを有効にしている場合は含まれることがあります)。</li>
         </ul>
-        <p>サーバーはCloudflare(Workers・D1)にあり、国外の場合があります。天気は韓国気象庁、AirKorea、MET Norwayから取得し、都市の座標や測定所名だけを送ります。決済はGoogle Playが処理します。利用統計とエラー報告はGoogle(Firebase)が処理し、国外のサーバーに保存されることがあります。氏名・メール・体験用の端末の値は一緒に送りません。</p>
-        <p>「アラームとリマインダー」の許可はホームウィジェットの時刻を合わせるためだけに使います。13歳未満を対象としていません。</p>
+        <p>サーバーはCloudflare(Workers・D1)にあり、国外の場合があります。天気は韓国気象庁、AirKorea、MET Norwayから取得し、都市の座標や測定所名だけを送ります。決済はAndroidではGoogle Play、iPhone・iPadではAppleが処理します。利用統計とエラー報告はGoogle(Firebase)が処理し、国外のサーバーに保存されることがあります。氏名・メール・体験用の端末の値は一緒に送りません。</p>
+        <p>「アラームとリマインダー」の許可(Androidのみ)はホームウィジェットの時刻を合わせるためだけに使います。13歳未満を対象としていません。</p>
         <h2>欧州経済領域(EEA)・英国・スイス</h2>
         <p>法的根拠は契約の履行(天気・購入の確認、GDPR第6条1項b)と正当な利益(体験を一度だけ数えること・不正利用の防止・利用統計とエラー報告によるアプリの改善、同項f)です。利用統計に異議がある場合はメールでお知らせください。欧州外への移転はEU標準契約条項(SCC)などの保護措置に基づきます。閲覧・訂正・削除・処理の制限・異議申し立て・データポータビリティを求めることができ、1か月以内にお答えします。監督機関に苦情を申し立てることもできます。アカウントがなく変換後の端末番号のみを保管しているため、記録の特定に追加の確認が必要な場合があります。</p>
-        <p>運営者: ソン・ゴンホ · <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a> · 施行日 2026年11月24日 · 改定 2026年12月16日(利用統計・エラー報告の追加)</p>
+        <p>運営者: ソン・ゴンホ · <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a> · 施行日 2026年11月24日 · 改定 2026年12月16日(利用統計・エラー報告の追加)、2026年12月30日(iPhone・iPadアプリの追加)</p>
     </div>
 </body>
 </html>
