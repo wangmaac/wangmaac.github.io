@@ -17,8 +17,8 @@
 <body>
     <nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#ja">日本語</a></nav>
     <h1 id="ko">개인정보처리방침</h1>
-    <p>본 개인정보처리방침은 안드로이드 앱 <strong>아슬아슬 탑 쌓기</strong>
-       (Wobbly Tower, 패키지명 <code>com.ghsong.wobbly_tower</code>, 이하 "앱")에 적용됩니다.
+    <p>본 개인정보처리방침은 Android 앱과 iPhone(iOS) 앱 <strong>아슬아슬 탑 쌓기</strong>
+       (Wobbly Tower, Android 패키지명 <code>com.ghsong.wobbly_tower</code>, iOS 번들 ID <code>com.ghsong.wobblytower</code>, 이하 "앱")에 적용됩니다.
        앱은 회원가입·로그인을 요구하지 않으며, 사용자의 <strong>이름·이메일·전화번호 등
        직접적인 개인 식별 정보를 수집하지 않습니다</strong>.</p>
 
@@ -29,21 +29,22 @@
         <li>소리 켜기/끄기, 고른 화면 언어 등 앱 설정</li>
     </ul>
 
-    <h2>2. 판 수와 주간 순위를 위해 서버로 보내는 정보</h2>
-    <p>하루 무료 판 수를 세고 모든 사용자가 겨루는 "주간 순위"를 만들기 위해 다음 정보를 서버로 보내고 저장합니다.</p>
+    <h2>2. 판 수와 순위를 위해 서버로 보내는 정보</h2>
+    <p>하루 무료 판 수를 세고 Android·iPhone 사용자가 함께 겨루는 "전체 순위"를 만들기 위해 다음 정보를 서버로 보내고 저장합니다.</p>
     <ul>
         <li><strong>설치 번호</strong>: 앱을 처음 실행할 때 기기 안에서 만드는 무작위 번호입니다.
             이름·전화번호·기기 고유번호와 관련이 없으며, 서버에는 원래 번호가 아니라
             되돌릴 수 없는 해시값(SHA-256)만 저장합니다.</li>
         <li><strong>자동으로 만든 이름</strong>: 서버가 정해진 단어 목록에서 골라 붙이는 이름(예: "용감한 빨강판다")입니다.
             사용자가 직접 글을 입력하지 않으며, 순위표에서 다른 사용자에게 보입니다.</li>
-        <li><strong>판 기록</strong>: 판을 시작하고 끝낸 시각, 점수(쌓은 층수), 이번 주 최고 기록과 역대 최고 기록</li>
+        <li><strong>판 기록</strong>: 판을 시작하고 끝낸 시각, 점수(쌓은 층수), 역대 최고 기록</li>
+        <li><strong>기기 종류</strong>: Android 또는 iPhone. 순위표에서 이름과 함께 표시될 수 있습니다.</li>
         <li><strong>하루 이용 기록</strong>: 그날 시작한 판 수, 광고를 보고 받은 판 수와 광고 시작·보상 시각, 이름을 바꾼 횟수</li>
-        <li><strong>구매 기록</strong>: 광고 없음 구매 확인용 구매 토큰·주문 번호(Google Play가 발급). 구매를 확인하고 환불을 반영하는 데만 쓰며 결제 정보(카드 번호 등)는 받지 않습니다.</li>
+        <li><strong>구매 기록</strong>: 광고 없음 구매 확인용 구매 토큰·주문 번호(Google Play가 발급) 또는 거래 번호(Apple App Store가 발급). 구매를 확인하고 환불을 반영하는 데만 쓰며 결제 정보(카드 번호 등)는 받지 않습니다.</li>
         <li><strong>IP 주소</strong>: 짧은 시간에 몰리는 과도한 접속을 막는 데에만 쓰며, 몇 분 뒤 자동으로 지웁니다.</li>
     </ul>
     <ul>
-        <li>목적: 하루 판 수 관리, 주간 순위·참가 인원 표시, 점수 위조와 과도한 요청 방지</li>
+        <li>목적: 하루 판 수 관리, 순위·참가 인원 표시, 점수 위조와 과도한 요청 방지</li>
         <li>처리 위치: Cloudflare(서버 운영 위탁). 전송 구간은 HTTPS로 암호화합니다.</li>
         <li>보관: 서비스 운영 기간 동안 보관합니다(IP 주소 제외). 구매 기록(구매 확인과 환불 반영에만 씀)을 빼면 기록은
             이름·연락처와 연결되지 않습니다. 앱 데이터를 지우거나 다시 설치하면 새 설치 번호와 새 이름이 만들어져
@@ -51,7 +52,7 @@
     </ul>
 
     <h2>3. 광고를 위해 수집되는 정보</h2>
-    <p>앱은 그날의 무료 판을 다 쓴 뒤 사용자가 직접 "광고 보고 2판 더"를 눌러 시청하는 <strong>보상형 광고</strong>에 한해
+    <p>앱은 그날의 무료 판을 다 쓴 뒤 사용자가 직접 "광고 보고 ○판 더"를 눌러 시청하는 <strong>보상형 광고</strong>에 한해
        Google AdMob 을 사용합니다. 이 과정에서 Google 이 광고 게재·광고 성과 측정·부정 방지를 위해
        다음 정보를 수집할 수 있습니다.</p>
     <ul>
@@ -59,6 +60,8 @@
         <li>처리 주체: Google AdMob</li>
     </ul>
     <p>게임 중에는 광고가 나오지 않으며, 광고를 시청하지 않아도 매일 무료 판으로 게임을 이용할 수 있습니다.</p>
+    <p><strong>iPhone 사용자</strong>에게는 광고 식별자(IDFA)를 쓰기 전에 iOS의 추적 허용 창으로 먼저 묻습니다.
+       허용하지 않으면 광고 식별자를 쓰지 않으며, 게임은 똑같이 이용할 수 있습니다.</p>
     <p><strong>유럽경제지역(EEA)·영국·스위스 사용자</strong>에게는 Google 의 동의 관리 도구(User Messaging Platform)로
        광고를 위한 개인정보 처리에 대한 동의를 먼저 묻고, 그 선택에 따라서만 광고를 요청합니다.
        선택은 앱 시작 화면의 <strong>광고 개인정보 설정</strong>에서 언제든 바꿀 수 있습니다.
@@ -93,10 +96,10 @@
     <h2>7. 수집 거부 및 데이터 삭제</h2>
     <ul>
         <li><strong>광고 ID 거부:</strong> 안드로이드 설정 &gt; 개인정보 보호 &gt; 광고에서
-            광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+            광고 ID를 재설정하거나 삭제할 수 있습니다. iPhone은 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 앱의 추적 허용을 끌 수 있습니다.</li>
         <li><strong>광고 동의 변경(EEA·영국·스위스):</strong> 앱 시작 화면의 광고 개인정보 설정에서 바꿀 수 있습니다.</li>
         <li><strong>기기 내 데이터 삭제:</strong> 앱을 삭제하거나
-            안드로이드 설정 &gt; 애플리케이션 &gt; 아슬아슬 탑 쌓기 &gt; 저장공간에서 데이터를 지우면
+            (Android) 설정 &gt; 애플리케이션 &gt; 아슬아슬 탑 쌓기 &gt; 저장공간에서 데이터를 지우면
             기기 안의 설치 번호와 설정이 삭제되고, 이용 통계용 앱 인스턴스 ID 도 새로 만들어집니다.</li>
         <li><strong>서버 기록:</strong> 판 수와 순위는 서버가 관리하므로 앱은 인터넷 연결이 있어야 게임을 시작할 수 있습니다.
             서버 기록 삭제를 원하면 아래 이메일로 문의해 주세요. 다만 기록이 개인을 식별할 수 없는 형태로만 저장되어
@@ -112,31 +115,33 @@
         <li>이메일: <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a></li>
     </ul>
     <p>본 방침은 법령 및 서비스 변경에 따라 수정될 수 있으며, 변경 시 본 페이지를 통해 고지합니다.</p>
-    <p>시행일: 2026년 10월 20일 · 개정: 2026년 10월 29일(이용 통계 추가)</p>
+    <p>시행일: 2026년 10월 20일 · 개정: 2026년 10월 29일(이용 통계 추가), 2026년 12월 31일(iPhone 앱·전체 순위)</p>
 
     <div class="en">
         <h1 id="en">Privacy Policy</h1>
-        <p>This policy applies to the Android app <strong>Wobbly Tower (아슬아슬 탑 쌓기)</strong>,
-           package <code>com.ghsong.wobbly_tower</code>. No sign-up or login is required and the app does not collect
+        <p>This policy applies to the Android and iPhone (iOS) apps <strong>Wobbly Tower (아슬아슬 탑 쌓기)</strong>,
+           Android package <code>com.ghsong.wobbly_tower</code> and iOS bundle ID <code>com.ghsong.wobblytower</code>. No sign-up or login is required and the app does not collect
            your name, email or phone number.</p>
         <h2>1. Data stored only on your device</h2>
         <p>Your install ID (see 2), a server session token and app settings (sound on/off, chosen language) are stored on your
            device and deleted when you uninstall the app.</p>
-        <h2>2. Data sent for daily plays and the weekly ranking</h2>
-        <p>To count free plays and run the weekly ranking, the app sends and the server stores:
+        <h2>2. Data sent for daily plays and the ranking</h2>
+        <p>To count free plays and run the all-time ranking shared by Android and iPhone players, the app sends and the server stores:
            an <strong>install ID</strong> (a random number created on your device, stored on the server only as an irreversible SHA-256 hash);
            an <strong>auto-generated name</strong> picked by the server from fixed word lists (e.g. "Brave Red Panda" — you never type it,
-           and other players see it on the ranking); <strong>game records</strong> (start and end times, score in floors, weekly and all-time best);
-           <strong>daily usage</strong> (plays started, plays earned from ads with ad start and reward times, name changes); <strong>purchase records</strong> (the purchase token and order ID that Google Play issues when you buy "No ads · Unlimited",
+           and other players see it on the ranking); <strong>game records</strong> (start and end times, score in floors, all-time best); your <strong>device type</strong> (Android or iPhone, which may be shown next to your name on the ranking);
+           <strong>daily usage</strong> (plays started, plays earned from ads with ad start and reward times, name changes); <strong>purchase records</strong> (the purchase token and order ID that Google Play issues, or the transaction ID that the Apple App Store issues, when you buy "No ads · Unlimited",
            used only to verify the purchase and apply refunds; we never receive payment details such as card numbers); and your
            <strong>IP address</strong>, used only to block request floods and deleted automatically after a few minutes.
            The server runs on Cloudflare and traffic is encrypted. Records other than IP addresses are kept while the service runs;
            apart from purchase records (kept only to confirm the purchase and apply refunds), they are not tied to your name or contact details. Clearing app data or reinstalling creates a new install ID and name.</p>
         <h2>3. Data collected for advertising</h2>
-        <p>The app uses Google AdMob only for <strong>rewarded ads you choose to watch</strong> by tapping "Watch an ad for 2 more"
+        <p>The app uses Google AdMob only for <strong>rewarded ads you choose to watch</strong> by tapping the "Watch an ad" button
            after using up the day's free plays. Google may collect device or other IDs (such as the Advertising ID), IP address
            (approximate location), ad interactions and diagnostics for advertising, measurement and fraud prevention.
            No ads appear during play, and you can keep playing with the daily free plays without watching ads.</p>
+        <p>On <strong>iPhone</strong>, the app asks through the iOS tracking prompt before the advertising identifier (IDFA) is used.
+           If you decline, the identifier is not used and the game works the same.</p>
         <p>Users in the <strong>European Economic Area, the UK and Switzerland</strong> are first asked for consent through
            Google's User Messaging Platform, and ads are requested only as that choice allows. You can change your choice at any
            time with <strong>Ad privacy settings</strong> on the title screen. The game works the same without consent;
@@ -157,37 +162,40 @@
            the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a>
            and the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>.</p>
         <h2>7. Your choices</h2>
-        <p>Reset or delete the Advertising ID in Android Settings &gt; Privacy &gt; Ads. In the EEA, the UK and Switzerland,
+        <p>Reset or delete the Advertising ID in Android Settings &gt; Privacy &gt; Ads, or turn off tracking for the app in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking. In the EEA, the UK and Switzerland,
            change your ad consent with Ad privacy settings on the title screen. Clear the app's data or uninstall it to delete
            the on-device install ID and settings and to reset the app instance ID used for usage statistics. To ask for server records to be deleted, email us below; since records are stored
            in a form that does not identify you, we may not be able to find yours.</p>
         <h2>8. Children</h2>
         <p>The app is not directed to children under 13 and does not knowingly collect their personal information.</p>
         <h2>9. Contact</h2>
-        <p>Gunho Song — <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a>. Effective: October 20, 2026; updated October 29, 2026 (usage statistics).</p>
+        <p>Gunho Song — <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a>. Effective: October 20, 2026; updated October 29, 2026 (usage statistics) and December 31, 2026 (iPhone app, all-time ranking).</p>
     </div>
 
     <div class="ja" lang="ja">
         <h1 id="ja">プライバシーポリシー</h1>
-        <p>本ポリシーは Android アプリ <strong>ぐらぐらタワー (Wobbly Tower / 아슬아슬 탑 쌓기)</strong>
-           (パッケージ名 <code>com.ghsong.wobbly_tower</code>)に適用されます。会員登録・ログインは不要で、氏名・メールアドレス・電話番号などを収集しません。</p>
+        <p>本ポリシーは Android アプリと iPhone(iOS)アプリ <strong>ぐらぐらタワー (Wobbly Tower / 아슬아슬 탑 쌓기)</strong>
+           (Android パッケージ名 <code>com.ghsong.wobbly_tower</code>、iOS バンドル ID <code>com.ghsong.wobblytower</code>)に適用されます。会員登録・ログインは不要で、氏名・メールアドレス・電話番号などを収集しません。</p>
         <h2>1. 端末内にのみ保存される情報</h2>
         <p>インストール番号(下記2)、サーバー接続用のセッション、アプリ設定(サウンドのオン/オフ・選んだ言語)は端末内にのみ保存され、
            アプリを削除すると一緒に削除されます。</p>
-        <h2>2. プレイ回数と週間ランキングのために送信する情報</h2>
-        <p>1日の無料プレイ回数を数え、週間ランキングを作るため、次の情報をサーバーへ送信・保存します。
+        <h2>2. プレイ回数とランキングのために送信する情報</h2>
+        <p>1日の無料プレイ回数を数え、Android と iPhone の利用者が一緒に競う総合ランキングを作るため、次の情報をサーバーへ送信・保存します。
            <strong>インストール番号</strong>(端末内で作る無作為な番号。サーバーには元に戻せない SHA-256 ハッシュのみ保存)、
            <strong>自動で作られた名前</strong>(サーバーが決まった単語リストから選ぶ名前。例:「勇敢な赤パンダ」。利用者が文字を入力することはなく、ランキングで他の利用者に表示されます)、
-           <strong>プレイ記録</strong>(開始・終了時刻、スコア(段数)、今週の最高記録と歴代最高記録)、
+           <strong>プレイ記録</strong>(開始・終了時刻、スコア(段数)、歴代最高記録)、
+           <strong>端末の種類</strong>(Android または iPhone。ランキングで名前と一緒に表示されることがあります)、
            <strong>1日の利用記録</strong>(その日に始めた回数、広告で得た回数と広告の開始・報酬時刻、名前を変えた回数)、
-           <strong>購入記録</strong>(「広告なし・無制限」の購入時に Google Play が発行する購入トークンと注文番号。購入の確認と払い戻しの反映にのみ使い、カード番号などの決済情報は受け取りません)、
+           <strong>購入記録</strong>(「広告なし・無制限」の購入時に Google Play が発行する購入トークンと注文番号、または Apple App Store が発行する取引番号。購入の確認と払い戻しの反映にのみ使い、カード番号などの決済情報は受け取りません)、
            そして<strong>IP アドレス</strong>(短時間の過剰なアクセスを防ぐためだけに使い、数分後に自動で削除)。
            サーバーは Cloudflare で運用し、通信は暗号化されます。IP アドレス以外の記録はサービス運営期間中保存されます。購入記録(購入の確認と払い戻しの反映にのみ使用)を除き、氏名や連絡先とは結び付けられません。
            アプリのデータを消去するか再インストールすると、新しいインストール番号と名前が作られます。</p>
         <h2>3. 広告のために収集される情報</h2>
-        <p>本アプリは、その日の無料プレイを使い切ったあと利用者が自分で「広告を見てもう2回」を押して視聴する<strong>リワード広告</strong>にのみ Google AdMob を使用します。
+        <p>本アプリは、その日の無料プレイを使い切ったあと利用者が自分で「広告を見てもう○回」を押して視聴する<strong>リワード広告</strong>にのみ Google AdMob を使用します。
            Google は広告配信・効果測定・不正防止のため、端末やその他の ID(広告 ID など)、IP アドレス(おおよその位置)、
            広告とのやり取り、診断情報を収集することがあります。プレイ中に広告は表示されず、広告を見なくても毎日の無料プレイで遊べます。</p>
+        <p><strong>iPhone</strong> では、広告識別子(IDFA)を使う前に iOS のトラッキング許可画面で確認します。
+           許可しない場合は広告識別子を使わず、ゲームは同じように遊べます。</p>
         <p><strong>欧州経済領域(EEA)・英国・スイスの利用者</strong>には、Google の同意管理ツール(User Messaging Platform)で
            広告のための個人情報の取り扱いへの同意を先に確認し、その選択に従ってのみ広告をリクエストします。
            選択はタイトル画面の<strong>広告のプライバシー設定</strong>でいつでも変更できます。同意しなくてもゲームはそのまま遊べます
@@ -206,14 +214,14 @@
            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase のプライバシー情報</a>、
            <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare プライバシーポリシー</a>をご覧ください。</p>
         <h2>7. 選択と削除</h2>
-        <p>広告 ID は Android の設定 &gt; プライバシー &gt; 広告 でリセット・削除できます。EEA・英国・スイスでは、
+        <p>広告 ID は Android の設定 &gt; プライバシー &gt; 広告 でリセット・削除できます。iPhone は 設定 &gt; プライバシーとセキュリティ &gt; トラッキング でアプリの許可をオフにできます。EEA・英国・スイスでは、
            タイトル画面の広告のプライバシー設定で広告への同意を変更できます。アプリのデータを消去するかアプリを削除すると、
            端末内のインストール番号と設定が削除され、利用統計用のアプリインスタンス ID も新しくなります。サーバーの記録の削除を希望する場合は下記メールへご連絡ください。
            ただし記録は個人を特定できない形でのみ保存されるため、ご本人の記録を特定できない場合があります。</p>
         <h2>8. 子どもについて</h2>
         <p>本アプリは13歳未満の子どもを主な対象としておらず、子どもの個人情報を意図的に収集しません。</p>
         <h2>9. お問い合わせ</h2>
-        <p>ソン・ゴンホ(Gunho Song) — <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a>。施行日: 2026年10月20日。改定: 2026年10月29日(利用統計を追加)。</p>
+        <p>ソン・ゴンホ(Gunho Song) — <a href="mailto:gunhosong@kakao.com">gunhosong@kakao.com</a>。施行日: 2026年10月20日。改定: 2026年10月29日(利用統計を追加)、2026年12月31日(iPhone アプリ・総合ランキング)。</p>
     </div>
 </body>
 </html>
