@@ -18,8 +18,8 @@
 </head>
 <body>
     <h1>개인정보처리방침</h1>
-    <p>본 개인정보처리방침은 안드로이드 앱 <strong>올거제</strong>
-       (패키지명 <code>cc.ghsong.allgeoje</code>, 이하 "앱")에 적용됩니다.</p>
+    <p>본 개인정보처리방침은 안드로이드·iPhone 앱 <strong>올거제</strong>
+       (패키지명·번들 ID <code>cc.ghsong.allgeoje</code>, 이하 "앱")에 적용됩니다.</p>
 
     <p>앱은 회원가입이나 로그인을 요구하지 않으며, 사용자의 이름·이메일·전화번호 등
        직접적인 개인 식별 정보를 <strong>수집하지 않습니다</strong>. 아래는 앱이
@@ -70,7 +70,9 @@
     <h2>2. 광고를 위해 수집되는 정보</h2>
     <p>앱은 뉴스·시청 소식 목록 사이와 목록 하단에 Google AdMob 광고를 표시합니다.
        이 과정에서 AdMob이 광고 제공과 성과 측정을 위해
-       <strong>광고 ID(Advertising ID)를 포함한 기기 식별자</strong>를 사용할 수 있습니다.</p>
+       <strong>광고 ID(Advertising ID)를 포함한 기기 식별자</strong>를 사용할 수 있습니다.
+       iPhone 앱은 추적 허용을 요청하지 않아 광고 식별자(IDFA)를 쓰지 않으며,
+       맞춤형이 아닌 일반 광고만 요청합니다.</p>
     <ul>
         <li>수집 항목: 기기 또는 기타 ID(광고 ID)</li>
         <li>목적: 광고 게재 및 광고 성과 측정</li>
@@ -100,7 +102,9 @@
     <ul>
         <li><strong>기기 내부 정보:</strong> 앱을 삭제하거나
             안드로이드 설정 &gt; 애플리케이션 &gt; 올거제 &gt; 저장공간에서 데이터를 지우면
-            모두 삭제됩니다. 이 정보는 클라우드 백업·기기 이전 대상에서 제외됩니다.</li>
+            모두 삭제됩니다. 안드로이드에서는 이 정보가 클라우드 백업·기기 이전 대상에서
+            제외됩니다. iPhone에서는 앱을 삭제하면 지워지고, 사용자가 켜 둔 iCloud·컴퓨터
+            백업에는 앱 설정이 포함될 수 있습니다.</li>
         <li><strong>서버 저장 정보:</strong> 앱에서 알림을 모두 끄면 알림 키워드가 비워지고,
             앱을 삭제하면 푸시 토큰이 무효화되어 더 이상 알림이 가지 않습니다.
             서버는 다음 알림 발송 시 그 토큰이 무효임을 확인하면 토큰을 지웁니다(발송
@@ -133,11 +137,13 @@
     <h2>8. 수집 거부</h2>
     <ul>
         <li><strong>알림:</strong> 앱 내 알림 화면에서 모든 카테고리·키워드를 끄거나,
-            안드로이드 설정에서 앱의 알림 권한을 거부할 수 있습니다.</li>
+            휴대전화 설정(안드로이드 설정 또는 iPhone 설정 &gt; 알림)에서 앱의 알림 권한을
+            거부할 수 있습니다.</li>
         <li><strong>사용 통계:</strong> 앱 내 설정 화면에서 <strong>사용 통계 보내기</strong>를
             끄면 그 시점부터 전송하지 않습니다.</li>
         <li><strong>광고 ID:</strong> 안드로이드 설정 &gt; 개인정보 보호 &gt; 광고에서
-            광고 ID를 재설정하거나 삭제할 수 있습니다. 이 경우 맞춤형이 아닌 일반 광고가 표시됩니다.</li>
+            광고 ID를 재설정하거나 삭제할 수 있습니다. 이 경우 맞춤형이 아닌 일반 광고가 표시됩니다.
+            iPhone 앱은 광고 식별자를 쓰지 않습니다.</li>
     </ul>
 
     <h2>9. 아동 대상 여부</h2>
@@ -153,14 +159,16 @@
     <p>본 방침은 법령 및 서비스 변경에 따라 수정될 수 있으며, 변경 시 본 페이지를
        통해 고지합니다.</p>
 
-    <p><strong>시행일:</strong> 2026년 11월 6일 (최초 시행 2026년 9월 22일)</p>
+    <p><strong>시행일:</strong> 2026년 12월 30일 (최초 시행 2026년 9월 22일)</p>
+    <p style="font-size:13px"><strong>2026년 12월 30일 개정:</strong> iPhone 앱을 적용 대상에
+       더하고, iPhone에서의 광고·백업·알림 처리를 안내합니다.</p>
     <p style="font-size:13px"><strong>2026년 11월 6일 개정:</strong> 사용 통계(Firebase
        Analytics) 수집을 추가하고, 앱 설정에서 끄는 방법을 함께 안내합니다.</p>
 
     <div class="en">
         <h1>Privacy Policy</h1>
-        <p>This policy applies to the Android app <strong>AllGeoje (올거제)</strong>,
-           package <code>cc.ghsong.allgeoje</code>. The app requires no account and
+        <p>This policy applies to the Android and iPhone app <strong>AllGeoje (올거제)</strong>,
+           package / bundle ID <code>cc.ghsong.allgeoje</code>. The app requires no account and
            collects no name, e-mail address or phone number.</p>
 
         <h2>1. Data we store</h2>
@@ -176,7 +184,9 @@
         <h2>2. Advertising</h2>
         <p>The app shows Google AdMob ads in and below the article lists. AdMob may use
            your device's Advertising ID to serve and measure ads. Category: <em>Device
-           or other IDs</em>. No ads are shown on article detail pages.</p>
+           or other IDs</em>. The iPhone app
+           does not ask for tracking permission, does not use the IDFA and requests only
+           non-personalized ads. No ads are shown on article detail pages.</p>
 
         <h2>3. Usage analytics</h2>
         <p>The app uses <strong>Google Firebase Analytics</strong> to count anonymous
@@ -195,7 +205,8 @@
 
         <h2>5. Retention and deletion</h2>
         <p>Uninstalling the app or clearing its storage removes all on-device data,
-           which is also excluded from cloud backup and device transfer. Turning off all
+           which on Android is also excluded from cloud backup and device transfer (on
+           iPhone, app settings may be part of a backup you have enabled). Turning off all
            notifications clears your stored keywords; uninstalling invalidates the push
            token, which the server clears the next time it attempts to send to that
            token (not immediately — it may remain until then). To delete remaining
@@ -217,7 +228,7 @@
         <h2>9. Contact</h2>
         <p>Gunho Song — gunhosong@kakao.com</p>
 
-        <p><strong>Effective:</strong> 22 September 2026</p>
+        <p><strong>Effective:</strong> 30 December 2026 (first published 22 September 2026)</p>
     </div>
 </body>
 </html>
